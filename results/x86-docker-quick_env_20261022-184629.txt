@@ -1,0 +1,33 @@
+date: 2026-10-22T18:46:29+00:00
+target: x86-docker-quick
+OMP_NUM_THREADS: <unset: all logical cores>
+BENCH_QUICK: 1
+--- uname
+Linux 444d4359c2f0 7.1.1-76070101-generic #202606191302~1782222967~22.04~dfed2f1 SMP PREEMPT_DYNAMIC Tue J x86_64 x86_64 x86_64 GNU/Linux
+--- os
+Ubuntu 22.04.5 LTS
+--- cpu
+Architecture:                            x86_64
+CPU(s):                                  8
+Model name:                              11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      4
+Socket(s):                               1
+CPU max MHz:                             5000.0000
+CPU min MHz:                             400.0000
+--- memory
+               total        used        free      shared  buff/cache   available
+Mem:           15732        8359        4428         482        2944        5788
+Swap:          16543        3418       13124
+--- governor
+powersave
+--- compiler
+c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+--- cmake
+cmake version 3.22.1
+--- OpenFHE
+set(PACKAGE_VERSION "1.1.4")
+--- SEAL
+/usr/local/include/SEAL-4.1
+--- GMP
+6 2 1 

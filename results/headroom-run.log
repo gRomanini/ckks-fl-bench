@@ -1,0 +1,145 @@
+[fl_net_round] setup done for 5 clients
+==> profile=none mode=single d=7850 K=5
+    [fl_net_round] server profile=none mode=single model_dim=7850 clients=5
+      round 1: 44.7657 ms
+      round 2: 47.9802 ms
+      round 3: 41.2578 ms
+      round 4: 44.3872 ms
+      round 5: 45.2561 ms
+==> profile=none mode=threshold d=7850 K=5
+    [fl_net_round] server profile=none mode=threshold model_dim=7850 clients=5
+      round 1: 72.0165 ms
+      round 2: 64.2622 ms
+      round 3: 75.1301 ms
+      round 4: 71.4221 ms
+      round 5: 64.9093 ms
+==> profile=r100 mode=single d=7850 K=5
+    [fl_net_round] server profile=r100 mode=single model_dim=7850 clients=5
+      round 1: 128.108 ms
+      round 2: 128.665 ms
+      round 3: 128.687 ms
+      round 4: 127.647 ms
+      round 5: 128.267 ms
+==> profile=r100 mode=threshold d=7850 K=5
+    [fl_net_round] server profile=r100 mode=threshold model_dim=7850 clients=5
+      round 1: 179.141 ms
+      round 2: 185.639 ms
+      round 3: 172.673 ms
+      round 4: 175.683 ms
+      round 5: 175.751 ms
+==> profile=r20 mode=single d=7850 K=5
+    [fl_net_round] server profile=r20 mode=single model_dim=7850 clients=5
+      round 1: 522.161 ms
+      round 2: 519.461 ms
+      round 3: 518.09 ms
+      round 4: 519.029 ms
+      round 5: 519.152 ms
+==> profile=r20 mode=threshold d=7850 K=5
+    [fl_net_round] server profile=r20 mode=threshold model_dim=7850 clients=5
+      round 1: 688.403 ms
+      round 2: 703.726 ms
+      round 3: 688.548 ms
+      round 4: 688.024 ms
+      round 5: 685.18 ms
+==> profile=r5 mode=single d=7850 K=5
+    [fl_net_round] server profile=r5 mode=single model_dim=7850 clients=5
+      round 1: 1894.54 ms
+      round 2: 1891.31 ms
+      round 3: 1893.09 ms
+      round 4: 1892.25 ms
+      round 5: 1895.59 ms
+==> profile=r5 mode=threshold d=7850 K=5
+    [fl_net_round] server profile=r5 mode=threshold model_dim=7850 clients=5
+      round 1: 2496.32 ms
+      round 2: 2498.47 ms
+      round 3: 2530.67 ms
+      round 4: 2523.55 ms
+      round 5: 2498.01 ms
+==> profile=r1 mode=single d=7850 K=5
+    [fl_net_round] server profile=r1 mode=single model_dim=7850 clients=5
+      round 1: 9016.2 ms
+      round 2: 9004.55 ms
+      round 3: 9017.51 ms
+      round 4: 9015.22 ms
+      round 5: 9010.92 ms
+==> profile=r1 mode=threshold d=7850 K=5
+    [fl_net_round] server profile=r1 mode=threshold model_dim=7850 clients=5
+      round 1: 11849.3 ms
+      round 2: 11828.8 ms
+      round 3: 11816.6 ms
+      round 4: 11829.7 ms
+      round 5: 11845 ms
+==> done: results/x86-docker-fm1s59_net_20261118-101937.csv
+[fl_net_round] setup done for 5 clients
+==> profile=none mode=single d=7850 K=5
+    [fl_net_round] server profile=none mode=single model_dim=7850 clients=5
+      round 1: 23.0743 ms
+      round 2: 25.2483 ms
+      round 3: 25.2313 ms
+      round 4: 24.2492 ms
+      round 5: 23.2432 ms
+==> profile=none mode=threshold d=7850 K=5
+    [fl_net_round] server profile=none mode=threshold model_dim=7850 clients=5
+      round 1: 45.784 ms
+      round 2: 51.2957 ms
+      round 3: 46.553 ms
+      round 4: 50.842 ms
+      round 5: 48.6168 ms
+==> profile=r100 mode=single d=7850 K=5
+    [fl_net_round] server profile=r100 mode=single model_dim=7850 clients=5
+      round 1: 71.1466 ms
+      round 2: 70.7194 ms
+      round 3: 70.2146 ms
+      round 4: 71.8239 ms
+      round 5: 72.848 ms
+==> profile=r100 mode=threshold d=7850 K=5
+    [fl_net_round] server profile=r100 mode=threshold model_dim=7850 clients=5
+      round 1: 103.542 ms
+      round 2: 103.369 ms
+      round 3: 102.788 ms
+      round 4: 104.135 ms
+      round 5: 103.255 ms
+==> profile=r20 mode=single d=7850 K=5
+    [fl_net_round] server profile=r20 mode=single model_dim=7850 clients=5
+      round 1: 284.597 ms
+      round 2: 283.22 ms
+      round 3: 282.87 ms
+      round 4: 281.811 ms
+      round 5: 282.402 ms
+==> profile=r20 mode=threshold d=7850 K=5
+    [fl_net_round] server profile=r20 mode=threshold model_dim=7850 clients=5
+      round 1: 399.788 ms
+      round 2: 399.167 ms
+      round 3: 398.738 ms
+      round 4: 399.221 ms
+      round 5: 399.271 ms
+==> profile=r5 mode=single d=7850 K=5
+    [fl_net_round] server profile=r5 mode=single model_dim=7850 clients=5
+      round 1: 1016.16 ms
+      round 2: 1009.73 ms
+      round 3: 1006.1 ms
+      round 4: 1003.41 ms
+      round 5: 1006.29 ms
+==> profile=r5 mode=threshold d=7850 K=5
+    [fl_net_round] server profile=r5 mode=threshold model_dim=7850 clients=5
+      round 1: 1400.37 ms
+      round 2: 1397.87 ms
+      round 3: 1388.36 ms
+      round 4: 1390.58 ms
+      round 5: 1388.44 ms
+==> profile=r1 mode=single d=7850 K=5
+    [fl_net_round] server profile=r1 mode=single model_dim=7850 clients=5
+      round 1: 4632.06 ms
+      round 2: 4637.78 ms
+      round 3: 4633.91 ms
+      round 4: 4614.68 ms
+      round 5: 4614.3 ms
+==> profile=r1 mode=threshold d=7850 K=5
+    [fl_net_round] server profile=r1 mode=threshold model_dim=7850 clients=5
+      round 1: 6372.28 ms
+      round 2: 6347.62 ms
+      round 3: 6348.98 ms
+      round 4: 6348.01 ms
+      round 5: 6318.73 ms
+==> done: results/x86-docker-fm0s50_net_20261118-102229.csv
+### headroom done
